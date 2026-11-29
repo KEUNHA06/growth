@@ -1,0 +1,1 @@
+GitHub Pages: 압축을 풀고 index.html, manifest.webmanifest, sw.js, 아이콘 PNG 2개를 저장소 루트에 업로드하세요. Settings > Pages > Deploy from a branch > main / (root). HTTPS 주소를 Safari에서 열고 공유 > 홈 화면에 추가. 기존 기록은 TXT 백업 후 복원하세요. 최초 온라인 접속 후 오프라인 사용 가능. 실제 아이폰 테스트는 필요합니다.
